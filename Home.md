@@ -1,0 +1,1 @@
+The Documentation of timed can be found on https://timed.dev
