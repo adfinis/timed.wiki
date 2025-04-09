@@ -1,1 +1,1 @@
-The Documentation of timed can be found on https://timed.dev
+The Documentation of timed can be found on <a href="https://timed.dev" target="_blank">timed.dev</a>
